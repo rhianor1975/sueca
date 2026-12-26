@@ -1,0 +1,16 @@
+{
+  "bundle": {
+    "linux": {
+      "appimage": {
+        "bundleMediaFramework": true,
+        "files": {
+          "/usr/share/sueca/fonts/NotoSans-Regular.ttf": "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf",
+          "/usr/share/sueca/fonts/NotoSans-Bold.ttf": "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf",
+          "/usr/share/sueca/fonts/LinLibertine_RB.otf": "/usr/share/fonts/opentype/linux-libertine/LinLibertine_RB.otf",
+          "/usr/share/sueca/fonts/LICENSE-noto": "/usr/share/doc/fonts-noto-core/copyright",
+          "/usr/share/sueca/fonts/LICENSE-libertine": "/usr/share/doc/fonts-linuxlibertine/copyright"
+        }
+      }
+    }
+  }
+}

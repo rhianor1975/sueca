@@ -1,0 +1,17 @@
+{
+  "name": "sueca-desktop",
+  "version": "1.0.0",
+  "description": "Sueca as a Mac, Linux and Windows app. The game itself lives in the folder above and needs none of this.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "stage": "node stage.mjs",
+    "mac": "RUSTFLAGS=\"--remap-path-prefix=$HOME=/build\" tauri build --bundles app",
+    "appimage": "appimage/build.sh",
+    "windows": "windows/build.sh"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@tauri-apps/cli": "2.13.0"
+  }
+}

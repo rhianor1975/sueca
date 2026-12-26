@@ -1,0 +1,50 @@
+{
+  "$schema": "../node_modules/@tauri-apps/cli/config.schema.json",
+  "productName": "Sueca",
+  "mainBinaryName": "sueca",
+  "version": "1.0.0",
+  "identifier": "io.github.rhianor1975.sueca",
+  "build": {
+    "frontendDist": "../dist",
+    "beforeBuildCommand": "node stage.mjs"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "Sueca",
+        "url": "index.html",
+        "width": 1440,
+        "height": 900,
+        "minWidth": 800,
+        "minHeight": 520,
+        "center": true,
+        "preventOverflow": true,
+        "backgroundColor": "#0b3f7d"
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": [
+      "app"
+    ],
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "category": "Game",
+    "copyright": "MIT",
+    "resources": {
+      "../../LICENSE": "LICENSE.txt"
+    },
+    "macOS": {
+      "minimumSystemVersion": "11.0"
+    }
+  }
+}
